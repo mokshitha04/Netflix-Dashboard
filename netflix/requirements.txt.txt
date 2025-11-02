@@ -1,0 +1,26 @@
+Step 1: Create a requirements.txt file
+
+streamlit==1.39.0
+pandas==2.2.2
+plotly==5.24.1
+
+SREP2:-  Apply (install) the requirements
+
+pip install -r requirements.txt
+
+This will automatically install all dependencies listed in the file
+
+Step 3: Verify installation
+
+pip list
+
+You should see:
+
+streamlit     1.39.0
+pandas        2.2.2
+plotly        5.24.1
+
+Step 4: Run your app again
+
+streamlit run NetflixDashboard.py
+
